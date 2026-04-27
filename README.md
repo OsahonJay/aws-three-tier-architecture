@@ -118,7 +118,7 @@ curl -o /var/www/html/index.html \
 
 ## Team
 
-**CloudBoosta Academy — Group B — Option 2**
+**CloudBoosta Academy  Group B**
 
 - Osahon Igbogbo
 - Emmanuel Onuoha

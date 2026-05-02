@@ -1,7 +1,5 @@
 # AWS Three-Tier Architecture — Sloff Electronics
 
-Testing Jenkins
-
 A production-grade AWS Three-Tier Architecture built from scratch for **Sloff Electronics**, a fictional UK-based online electronics retailer. Completed as part of the **CloudBoosta Academy Cloud Engineering Bootcamp 2026**, Group B.
 
 ## Live URL
